@@ -1,0 +1,38 @@
+.btn {
+    color: white;
+    background-color: $colorPrimary;
+    width: 15%;
+    padding: .7em;
+    margin: 0 1em;
+    text-align: center;
+    border-radius: 60px;
+    -webkit-border-radius: 60px;
+    -moz-border-radius: 60px;
+    -ms-border-radius: 60px;
+    -o-border-radius: 60px;
+    @include transitionTiming();
+
+    &:hover {
+        background-color: #466eac;
+    }
+}
+
+.btn-outline {
+    color: $colorPrimary;
+    border: 2px solid $colorPrimary;
+    width: 15%;
+    text-align: center;
+    padding: .7em;
+    margin: 0 1em;
+    border-radius: 60px;
+    -webkit-border-radius: 60px;
+    -moz-border-radius: 60px;
+    -ms-border-radius: 60px;
+    -o-border-radius: 60px;
+    @include transitionTiming();
+
+    &:hover {
+        background-color: $colorPrimary;
+        color: white;
+    }
+}

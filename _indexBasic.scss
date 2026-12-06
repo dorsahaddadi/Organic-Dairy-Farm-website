@@ -1,0 +1,21 @@
+@font-face {
+    font-family: Nunito-Regular;
+    src: url(font/Nunito-Regular.ttf);
+}
+
+* {
+    font-family: Nunito-Regular, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    background-color: #eaecee;
+}
